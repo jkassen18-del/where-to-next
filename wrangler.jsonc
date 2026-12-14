@@ -1,0 +1,83 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "wtn",
+  "account_id": "566e41c85b5768c832b4b88a6f45b955",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-14",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wtn-staging",
+      "database_id": "e0495af7-3c07-442e-a49c-e3621180aa37",
+      "migrations_dir": "db/migrations"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "staging"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  },
+  "env": {
+    "staging": {
+      "name": "wtn-staging",
+      "workers_dev": false,
+      "preview_urls": false,
+      "vars": {
+        "APP_ENV": "staging"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "wtn-staging",
+          "database_id": "e0495af7-3c07-442e-a49c-e3621180aa37",
+          "migrations_dir": "db/migrations"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "staging-wtn.offthegroundrunning.co.za",
+          "custom_domain": true
+        }
+      ]
+    },
+    "production": {
+      "name": "wtn-production",
+      "workers_dev": false,
+      "preview_urls": false,
+      "vars": {
+        "APP_ENV": "production"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "wtn-production",
+          "database_id": "7ecd7ab3-3745-4662-ad52-7293b4de20f0",
+          "migrations_dir": "db/migrations"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "wtn.offthegroundrunning.co.za",
+          "custom_domain": true
+        }
+      ]
+    }
+  }
+}

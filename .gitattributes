@@ -1,8 +1,4 @@
 * text=auto eol=lf
-*.png binary
-*.jpg binary
-*.jpeg binary
-*.gif binary
-*.ico binary
-*.pdf binary
-*.zip binary
+*.svg text eol=lf
+*.webmanifest text eol=lf
+*.{png,jpg,jpeg,gif,ico,pdf,zip,gz,woff,woff2} binary
