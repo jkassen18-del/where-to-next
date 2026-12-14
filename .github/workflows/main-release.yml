@@ -30,8 +30,14 @@ jobs:
         with:
           node-version-file: .nvmrc
 
+      - name: Restore committed lockfile
+        run: npm run lockfile:restore
+
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+
+      - name: Audit locked dependencies
+        run: npm audit --audit-level=high
 
       - name: Typecheck
         run: npm run typecheck

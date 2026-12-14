@@ -20,7 +20,7 @@ A mobile-first event discovery PWA for finding parties, music events and nights 
 ## Local development
 
 ```bash
-npm ci
+npm run setup
 npm run dev
 ```
 
@@ -35,7 +35,7 @@ npm run build
 npm run deploy:dry-run
 ```
 
-The migration tests use an in-memory SQLite database and never contact a remote Cloudflare database.
+The compressed npm lockfile is committed as `package-lock.json.gz`; `npm run setup` restores the standard npm lockfile and installs frozen dependencies. The migration tests use an in-memory SQLite database and never contact a remote Cloudflare database.
 
 ## Data and migrations
 

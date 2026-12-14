@@ -6,7 +6,7 @@ Mobile-first South African event discovery PWA. Cloudflare is the only hosting a
 
 ## Commands
 
-- Install: `npm ci`
+- Install: `npm run setup` (restores the committed compressed lockfile, then runs `npm ci`)
 - Dev server: `npm run dev`
 - Typecheck: `npm run typecheck`
 - Tests: `npm test` (Python unittest; in-memory SQLite)
