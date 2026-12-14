@@ -20,6 +20,7 @@ async function walk(directory) {
 }
 
 const source = JSON.parse(await readFile(path.join(root, "wrangler.jsonc"), "utf8"));
+if (!source.account_id) throw new Error("Cloudflare account_id is required in wrangler.jsonc");
 const environment = source.env?.[target];
 if (!environment?.name || !Array.isArray(environment.d1_databases) || environment.d1_databases.length !== 1) {
   throw new Error(`Missing or invalid ${target} Worker/D1 configuration in wrangler.jsonc`);

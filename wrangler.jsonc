@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "wtn",
+  "account_id": "566e41c85b5768c832b4b88a6f45b955",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-12-14",
   "compatibility_flags": [
