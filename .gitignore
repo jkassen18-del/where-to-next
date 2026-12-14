@@ -1,47 +1,13 @@
-# Operating systems
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# Editors and IDEs
-.idea/
-.vscode/*
-!.vscode/extensions.json
-!.vscode/settings.example.json
-*.swp
-*.swo
-
-# Environment files and secrets
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.dev.vars.*
 .env
 .env.*
 !.env.example
-*.pem
-*.key
-*.p12
-*.pfx
-secrets/
-.credentials/
-
-# Logs and temporary files
 *.log
-logs/
-tmp/
-temp/
-
-# Common generated dependencies and build output
-node_modules/
-vendor/
-dist/
-build/
+*.tsbuildinfo
 coverage/
-.pytest_cache/
-__pycache__/
-.venv/
-venv/
-bin/
-obj/
-target/
-
-# Local tool state
-.terraform/
-.terragrunt-cache/
+CLAUDE.local.md
+.DS_Store
