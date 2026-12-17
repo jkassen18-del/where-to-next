@@ -9,6 +9,7 @@ type EventRow = {
   id: string;
   title: string;
   description: string;
+  cover_image_url: string | null;
   start_at: string;
   end_at: string | null;
   timezone: string;
@@ -74,7 +75,7 @@ app.get("/api/events", async (c) => {
   }
 
   const sql =
-    "SELECT e.id, e.title, e.description, e.start_at, e.end_at, e.timezone, " +
+    "SELECT e.id, e.title, e.description, e.cover_image_url, e.start_at, e.end_at, e.timezone, " +
     "e.ticket_mode, e.price_zar, e.age_restriction, e.is_verified, e.is_demo, " +
     "v.name AS venue_name, v.address, v.city, v.province, " +
     "GROUP_CONCAT(i.name, ', ') AS categories " +
@@ -90,7 +91,7 @@ app.get("/api/events", async (c) => {
 
 app.get("/api/events/:id", async (c) => {
   const event = await c.env.DB.prepare(
-    "SELECT e.id, e.title, e.description, e.start_at, e.end_at, e.timezone, " +
+    "SELECT e.id, e.title, e.description, e.cover_image_url, e.start_at, e.end_at, e.timezone, " +
     "e.ticket_mode, e.price_zar, e.age_restriction, e.is_verified, e.is_demo, " +
     "v.name AS venue_name, v.address, v.city, v.province, " +
     "GROUP_CONCAT(i.name, ', ') AS categories " +

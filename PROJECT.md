@@ -24,7 +24,7 @@ The temporary custom domains are defined in `wrangler.jsonc`; do not copy them i
 
 ## Design
 
-Use the Apple source design system from `enterprise-design-systems/Apple`. WTN's semantic accent is red. Use the supplied type scale, spacing, radii, surfaces, separators, shadows, component patterns and motion tokens. Avoid generic coloured icons, unnecessary cards and unrelated brand motifs.
+Use the Monolith dark system with an iOS touch layer (see `docs/adr/0002-monolith-design-system.md`). Pure black background, `#111`/`#1a1a1a`/`#222` surfaces, white as the only action colour, and Geist as the only font. Green appears only next to a status word such as Going or Tonight. Use capsule buttons, segmented controls, a frosted tab bar on phones and a top nav on desktop. Avoid gradients, glows, coloured icons, emoji and decorative motifs.
 
 ## Privacy and scope
 

@@ -4,10 +4,10 @@
 
 | Target | Worker name | Custom domain | D1 |
 |---|---|---|---|
-| Staging | `wtn-staging` | `staging-wtn.offthegroundrunning.co.za` | `wtn-staging` |
-| Production | `wtn-production` | `wtn.offthegroundrunning.co.za` | `wtn-production` |
+| Staging | `wtn-staging` | `staging-wheretonext.pro` | `wtn-staging` |
+| Production | `wtn-production` | `wheretonext.pro` | `wtn-production` |
 
-These are temporary test hostnames. The registered zone used is `offthegroundrunning.co.za`.
+Both hostnames are Worker custom domains. `wheretonext.pro` and `staging-wheretonext.pro` are separate registered domains, so each must be an active zone in the Cloudflare account in `wrangler.jsonc` before the first deploy.
 
 ## Release sequence
 

@@ -9,7 +9,7 @@ The repository's reusable skill catalogue remains the source of truth. Read the 
 | React UI and interaction | [build-frontend](skills/build-frontend/SKILL.md) |
 | Hono API and request validation | [build-backend](skills/build-backend/SKILL.md) |
 | D1 schema and migration safety | [build-database](skills/build-database/SKILL.md) |
-| Apple tokens and component patterns | [build-design-system](skills/build-design-system/SKILL.md) |
+| Monolith tokens and component patterns | [build-design-system](skills/build-design-system/SKILL.md) |
 | Accessibility and responsive UI review | [review-ui-ux](skills/review-ui-ux/SKILL.md) |
 | Test planning and verification | [plan-test-strategy](skills/plan-test-strategy/SKILL.md), [test-validation](skills/test-validation/SKILL.md) |
 | Commits and pull requests | [build-commits](skills/build-commits/SKILL.md), [review-pull-request](skills/review-pull-request/SKILL.md) |
@@ -19,4 +19,4 @@ The repository's reusable skill catalogue remains the source of truth. Read the 
 
 ## Design source
 
-The Apple system files are imported from [Enterprise Design Systems — Apple](https://github.com/jkassen18-del/enterprise-design-systems/tree/main/Apple). WTN overrides the semantic accent to Apple red. No other design-system brand is active.
+Where To Next uses the Monolith dark system with an iOS touch layer. Tokens and components live in `src/styles.css`. The Apple/red system was retired in OFF-78; see `docs/adr/0002-monolith-design-system.md`. No other design-system brand is active.

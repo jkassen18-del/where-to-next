@@ -8,7 +8,7 @@ A mobile-first event discovery PWA for finding parties, music events and nights 
 - Hono API on Cloudflare Workers
 - Cloudflare Workers Static Assets for the PWA
 - Cloudflare D1 for event, venue, RSVP and future product data
-- Apple Design System source tokens and components, adapted with WTN red accents
+- Monolith dark design tokens with an iOS touch layer, in `src/styles.css`; Geist bundled locally
 
 ## Requirements
 

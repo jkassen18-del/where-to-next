@@ -27,6 +27,9 @@
   },
   "include": [
     "src/App.tsx",
-    "src/main.tsx"
+    "src/main.tsx",
+    "src/components",
+    "src/lib",
+    "src/pages"
   ]
 }

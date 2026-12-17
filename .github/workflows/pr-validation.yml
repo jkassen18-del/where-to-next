@@ -60,6 +60,9 @@ jobs:
       - name: Test D1 migrations and seed invariants
         run: npm test
 
+      - name: Test web helpers and routing
+        run: npm run test:web
+
       - name: Build PWA and Worker
         run: npm run build
 
