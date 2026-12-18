@@ -64,7 +64,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: staging
-      url: https://staging-wtn.offthegroundrunning.co.za
+      url: https://staging-wheretonext.pro
     concurrency:
       group: wtn-staging
       cancel-in-progress: false
@@ -123,7 +123,7 @@ jobs:
 
       - name: Verify staging health
         env:
-          WORKER_URL: https://staging-wtn.offthegroundrunning.co.za
+          WORKER_URL: https://staging-wheretonext.pro
         run: |
           set -euo pipefail
           response="$(curl --fail --silent --show-error --retry 10 --retry-delay 4 --retry-all-errors "$WORKER_URL/api/health")"
@@ -143,7 +143,7 @@ jobs:
         env:
           RELEASE_TAG: ${{ github.ref_name }}
           COMMENT: ${{ inputs.comment }}
-          WORKER_URL: https://staging-wtn.offthegroundrunning.co.za
+          WORKER_URL: https://staging-wheretonext.pro
         run: |
           {
             echo "## Staging deployment successful"
@@ -164,7 +164,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: production
-      url: https://wtn.offthegroundrunning.co.za
+      url: https://wheretonext.pro
     concurrency:
       group: wtn-production
       cancel-in-progress: false
@@ -218,7 +218,7 @@ jobs:
 
       - name: Verify production health
         env:
-          WORKER_URL: https://wtn.offthegroundrunning.co.za
+          WORKER_URL: https://wheretonext.pro
         run: |
           set -euo pipefail
           response="$(curl --fail --silent --show-error --retry 10 --retry-delay 4 --retry-all-errors "$WORKER_URL/api/health")"
@@ -238,7 +238,7 @@ jobs:
         env:
           RELEASE_TAG: ${{ github.ref_name }}
           COMMENT: ${{ inputs.comment }}
-          WORKER_URL: https://wtn.offthegroundrunning.co.za
+          WORKER_URL: https://wheretonext.pro
         run: |
           {
             echo "## Production deployment successful"

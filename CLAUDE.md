@@ -17,10 +17,11 @@ Mobile-first South African event discovery PWA. Cloudflare is the only hosting a
 
 ## Architecture
 
-- `src/App.tsx` — event discovery, filters, share links, temporary RSVP and event details.
+- `src/App.tsx` — app shell, history routing (`/`, `/search`, `/events/:id`, `/plans`), tab bar and RSVP state.
+- `src/pages/` — Discover, EventDetail and Plans screens.
+- `src/lib/` — API client, router and pure date/price helpers.
 - `src/worker/index.ts` — Hono API and D1 queries.
-- `src/styles/apple/` — source Apple Design System styles.
-- `src/styles.css` and `src/styles/wtn-theme.css` — WTN layout and red semantic accent.
+- `src/styles.css` — Monolith tokens and all component styles. Geist comes from `@fontsource-variable/geist`.
 - `db/migrations/` — immutable D1 schema migrations.
 - `db/seeds/dev.sql` — staging-only demo seed.
 - `wrangler.jsonc` — Cloudflare Worker, environment, domain and D1 configuration.
@@ -29,8 +30,8 @@ Mobile-first South African event discovery PWA. Cloudflare is the only hosting a
 ## Conventions and gotchas
 
 - Hosting is Cloudflare Workers + Static Assets + D1 only. Do not add Vercel hosting, configuration or workflows.
-- Use the Apple reference system with WTN red accents. Do not mix in another brand system.
-- Branches use `<type>/off-36-short-slug` for this issue; lowercase and hyphenated.
+- Use the Monolith dark system in `src/styles.css`: white is the only action colour, Geist is the only font. Do not mix in another brand system.
+- Branches use `<type>/off-<issue>-short-slug`; lowercase and hyphenated.
 - Commits use Conventional Commits with a lowercase scope. PRs remain draft until checks pass.
 - The Cloudflare Vite plugin writes a generated Wrangler config during build. For promotion, build once, then patch only the generated deployment configuration per environment. Never use `wrangler deploy --env` to retarget a Vite-plugin build.
 - Staging and production use different D1 database IDs. Verify the generated config's D1 binding before deployment.

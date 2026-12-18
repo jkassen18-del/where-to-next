@@ -45,6 +45,9 @@ jobs:
       - name: Test D1 migrations and seed invariants
         run: npm test
 
+      - name: Test web helpers and routing
+        run: npm run test:web
+
       - name: Build the release artifact once
         run: npm run build
 

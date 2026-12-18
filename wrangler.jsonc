@@ -52,7 +52,7 @@
       ],
       "routes": [
         {
-          "pattern": "staging-wtn.offthegroundrunning.co.za",
+          "pattern": "staging-wheretonext.pro",
           "custom_domain": true
         }
       ]
@@ -74,7 +74,7 @@
       ],
       "routes": [
         {
-          "pattern": "wtn.offthegroundrunning.co.za",
+          "pattern": "wheretonext.pro",
           "custom_domain": true
         }
       ]
